@@ -74,9 +74,9 @@ ______________________________________________________________________
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#9](https://github.com/lalitmee/markdown-previewer/pull/9) in [lalitmee/markdown-previewer](https://github.com/lalitmee/markdown-previewer)
-2. 💪 Opened PR [#9](https://github.com/lalitmee/markdown-previewer/pull/9) in [lalitmee/markdown-previewer](https://github.com/lalitmee/markdown-previewer)
-3. 🎉 Merged PR [#1](https://github.com/lalitmee/hn-revamped/pull/1) in [lalitmee/hn-revamped](https://github.com/lalitmee/hn-revamped)
+1. ❗ Opened issue [#17035](https://github.com/omacom/omarchy-plugin-marketplace/issues/17035) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)
+2. 🎉 Merged PR [#3](https://github.com/lalitmee/browse.omarchy/pull/3) in [lalitmee/browse.omarchy](https://github.com/lalitmee/browse.omarchy)
+3. 💪 Opened PR [#3](https://github.com/lalitmee/browse.omarchy/pull/3) in [lalitmee/browse.omarchy](https://github.com/lalitmee/browse.omarchy)
 
 <!--END_SECTION:activity-->
 
