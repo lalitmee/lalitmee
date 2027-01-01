@@ -74,7 +74,7 @@ ______________________________________________________________________
 
 <!--START_SECTION:activity-->
 
-1. ❗ Opened issue [#17035](https://github.com/omacom/omarchy-plugin-marketplace/issues/17035) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)
+1. ❗ Opened issue [#20431](https://github.com/omacom/omarchy-plugin-marketplace/issues/20431) in [omacom/omarchy-plugin-marketplace](https://github.com/omacom/omarchy-plugin-marketplace)
 2. 🎉 Merged PR [#3](https://github.com/lalitmee/browse.omarchy/pull/3) in [lalitmee/browse.omarchy](https://github.com/lalitmee/browse.omarchy)
 3. 💪 Opened PR [#3](https://github.com/lalitmee/browse.omarchy/pull/3) in [lalitmee/browse.omarchy](https://github.com/lalitmee/browse.omarchy)
 
